@@ -4,7 +4,7 @@
       "last_seen_sha": "2edb51297d5a2106b1c14c51b8c8798a4c5f372c"
     },
     "openai/codex": {
-      "last_seen_sha": "rust-v0.172.0"
+      "last_seen_sha": "rust-v0.173.0"
     }
   }
 }
