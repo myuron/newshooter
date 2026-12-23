@@ -1,10 +1,10 @@
 {
   "repos": {
     "anthropics/claude-code": {
-      "last_seen_sha": "87bae5fc0a9a7b8a48901102ef81476cc7d1a1c1"
+      "last_seen_sha": "9b17a2540a9354f782ae746d528c4bf2b30fda94"
     },
     "openai/codex": {
-      "last_seen_sha": "rust-v0.179.0"
+      "last_seen_sha": "rust-v0.180.0"
     }
   }
 }
