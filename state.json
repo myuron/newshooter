@@ -1,7 +1,7 @@
 {
   "repos": {
     "anthropics/claude-code": {
-      "last_seen_sha": "9b17a2540a9354f782ae746d528c4bf2b30fda94"
+      "last_seen_sha": "2f7e703b4dd4bef49eb6f2a53f91ac111fdea3f6"
     },
     "openai/codex": {
       "last_seen_sha": "rust-v0.180.0"
